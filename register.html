@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FootLinkPro - Register</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #228B22;
+            --light-green: #32CD32;
+            --dark-green: #006400;
+            --accent-orange: #FF8C00;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .registration-container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background-color: white;
+        }
+        
+        .registration-header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: var(--primary-green);
+        }
+        
+        .registration-header i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .form-label {
+            font-weight: 500;
+        }
+        
+        .btn-register {
+            background-color: var(--primary-green);
+            border: none;
+            padding: 10px 25px;
+            width: 100%;
+            font-weight: 500;
+        }
+        
+        .btn-register:hover {
+            background-color: var(--dark-green);
+        }
+        
+        .role-icon {
+            margin-right: 8px;
+            color: var(--primary-green);
+        }
+        
+        .login-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .login-link a {
+            color: var(--primary-green);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="registration-container">
+            <div class="registration-header">
+                <i class="fas fa-futbol"></i>
+                <h2>Join FootLinkPro</h2>
+                <p class="text-muted">Create your professional football network account</p>
+            </div>
+            
+            <form action="register.php" method="post">
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email Address</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                        <input type="password" class="form-control" id="password" name="password" placeholder="Create a password" required>
+                    </div>
+                    <div class="form-text">Use 8 or more characters with a mix of letters, numbers & symbols</div>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="role" class="form-label">I am a</label>
+                    <select class="form-select" id="role" name="role" required>
+                        <option value="" selected disabled>Select your role</option>
+                        <option value="player">
+                            <i class="fas fa-user role-icon"></i> Player
+                        </option>
+                        <option value="agent">
+                            <i class="fas fa-briefcase role-icon"></i> Agent
+                        </option>
+                        <option value="club">
+                            <i class="fas fa-building role-icon"></i> Club Representative
+                        </option>
+                        <option value="scout">
+                            <i class="fas fa-binoculars role-icon"></i> Scout
+                        </option>
+                    </select>
+                </div>
+                
+                <div class="d-grid mb-3">
+                    <button type="submit" class="btn btn-register btn-lg">Register Now</button>
+                </div>
+                
+                <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" id="terms" required>
+                    <label class="form-check-label" for="terms">
+                        I agree to the <a href="#" class="text-decoration-none">Terms of Service</a> and <a href="#" class="text-decoration-none">Privacy Policy</a>
+                    </label>
+                </div>
+                
+                <div class="login-link">
+                    Already have an account? <a href="login.html">Sign in</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Enhance the role select with icons (fallback for browsers that don't support option styling)
+        document.addEventListener('DOMContentLoaded', function() {
+            const roleSelect = document.getElementById('role');
+            const roleIcons = {
+                player: '<i class="fas fa-user role-icon"></i> Player',
+                agent: '<i class="fas fa-briefcase role-icon"></i> Agent',
+                club: '<i class="fas fa-building role-icon"></i> Club Representative',
+                scout: '<i class="fas fa-binoculars role-icon"></i> Scout'
+            };
+            
+            // Update displayed text when selection changes
+            roleSelect.addEventListener('change', function() {
+                const selectedOption = this.options[this.selectedIndex];
+                if (selectedOption.value && roleIcons[selectedOption.value]) {
+                    this.setAttribute('data-display-text', roleIcons[selectedOption.value]);
+                }
+            });
+            
+            // Initialize display
+            if (roleSelect.selectedIndex > 0) {
+                const selectedOption = roleSelect.options[roleSelect.selectedIndex];
+                if (selectedOption.value && roleIcons[selectedOption.value]) {
+                    roleSelect.setAttribute('data-display-text', roleIcons[selectedOption.value]);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

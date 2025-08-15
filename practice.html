@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Football Pro Network - MVP</title>
+</head>
+<body>
+
+<h1>Football Pro Network MVP</h1>
+
+<h2>Register</h2>
+<form action="register.php" method="post">
+  Email: <input type="email" name="email" required><br>
+  Password: <input type="password" name="password" required><br>
+  Role:
+  <select name="role" required>
+    <option value="player">Player</option>
+    <option value="agent">Agent</option>
+    <option value="club">Club</option>
+    <option value="scout">Scout</option>
+  </select><br>
+  <button type="submit">Register</button>
+</form>
+
+<hr>
+
+<h2>Login</h2>
+<form action="login.php" method="post">
+  Email: <input type="email" name="email" required><br>
+  Password: <input type="password" name="password" required><br>
+  <button type="submit">Login</button>
+</form>
+
+<hr>
+
+<h2>Search Users</h2>
+<form action="search.php" method="get">
+  Role:
+  <select name="role">
+    <option value="">Any</option>
+    <option value="player">Player</option>
+    <option value="agent">Agent</option>
+    <option value="club">Club</option>
+    <option value="scout">Scout</option>
+  </select><br>
+  Keyword (name or email): <input type="text" name="keyword"><br>
+  <button type="submit">Search</button>
+</form>
+
+</body>
+</html>

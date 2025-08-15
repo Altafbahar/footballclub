@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FootLinkPro - Football Professionals Network</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- Navigation with black background -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-futbol me-2"></i>Football Club
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="rolesDropdown" role="button" data-bs-toggle="dropdown">
+                            For
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-user me-2"></i>Players</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-building me-2"></i>Clubs</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-briefcase me-2"></i>Agents</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-binoculars me-2"></i>Scouts</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#community">Community</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    
+                    <div class="language-selector">
+                        <button class="language-btn btn-sm">
+                            <i class="fas fa-globe me-1"></i> EN
+                        </button>
+                    </div>
+                    
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-primary" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-primary" href="register.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Football Action Photo -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <span class="role-badge">NEW</span>
+                <h1 class="display-4 fw-bold mb-4">The Professional Network for Football Talent</h1>
+                <p class="lead mb-4">Connect players, clubs, agents, and scouts in one dedicated platform with advanced tools for talent discovery and career growth.</p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="login.html" class="btn btn-primary btn-lg px-4">Join as Player</a>
+                    <a href="login.html" class="btn btn-outline-light btn-lg px-4">I'm a Club/Scout</a>
+                    <a href="register.html" class="btn btn-outline-light btn-lg px-4">Agent Registration</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phase 1: MVP Features -->
+   
+
+    <!-- Phase 2: Premium Features -->
+    
+
+    <!-- Phase 3: Community Features -->
+    <section id="community" class="container py-5 my-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold"> Community Growth</h2>
+            <p class="text-muted">Connect and engage with the football community</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="community-post card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="person.png" 
+                                 alt="User" class="rounded-circle me-3" width="50">
+                            <div>
+                                <h5 class="mb-0">James Rodriguez <i class="fas fa-check-circle verified-badge"></i></h5>
+                                <small class="text-muted">Professional Player | 2h ago</small>
+                            </div>
+                        </div>
+                        <p>Looking for new opportunities in Europe. Attacking midfielder with 5 years pro experience. Check my highlights!</p>
+                        <div class="post-actions mt-3">
+                            <a href="#"><i class="far fa-thumbs-up me-1"></i> 24</a>
+                            <a href="#"><i class="far fa-comment me-1"></i> 5</a>
+                            <a href="#"><i class="fas fa-share me-1"></i> Share</a>
+                            <a href="#"><i class="far fa-bookmark me-1"></i> Save</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <div class="community-post card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="person.png" 
+                                 alt="User" class="rounded-circle me-3" width="50">
+                            <div>
+                                <h5 class="mb-0">Bayern Munich Academy <i class="fas fa-check-circle verified-badge"></i></h5>
+                                <small class="text-muted">Professional Club | 5h ago</small>
+                            </div>
+                        </div>
+                        <p>We're hosting online tryouts for U21 players next month. Register now for a chance to join our development program!</p>
+                        <div class="post-actions mt-3">
+                            <a href="#"><i class="far fa-thumbs-up me-1"></i> 142</a>
+                            <a href="#"><i class="far fa-comment me-1"></i> 28</a>
+                            <a href="#"><i class="fas fa-share me-1"></i> Share</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phase 4: Intelligence Features -->
+    <section class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Advanced Intelligence</h2>
+                <p class="text-muted">Data-driven tools for professional development</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="analytics-card card h-100 bg-dark border-0">
+                        <div class="card-body">
+                            <i class="fas fa-chart-line feature-icon"></i>
+                            <h4>Performance Analytics</h4>
+                            <p>Track your progress with detailed stats and metrics. Compare against benchmarks for your position.</p>
+                            <img src="oneball.png" 
+                                 class="img-fluid rounded mt-3" alt="Analytics">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="analytics-card card h-100 bg-dark border-0">
+                        <div class="card-body">
+                            <i class="fas fa-tag feature-icon"></i>
+                            <h4>Video Analysis</h4>
+                            <p>Tag moments in your match videos. Create highlight reels for specific skills or situations.</p>
+                            <img src="groundpicture.png" 
+                                 class="img-fluid rounded mt-3" alt="Video Analysis">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="analytics-card card h-100 bg-dark border-0">
+                        <div class="card-body">
+                            <i class="fas fa-handshake feature-icon"></i>
+                            <h4>Partnership Network</h4>
+                            <p>Connect with federations, academies, and sponsors through our verified partner network.</p>
+                            <img src="threeballs.png" 
+                                 class="img-fluid rounded mt-3" alt="Partnership">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="stat-number">10,000+</div>
+                    <p>Players</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">500+</div>
+                    <p>Clubs</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">1,200+</div>
+                    <p>Agents</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">50+</div>
+                    <p>Countries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5" style="background-color: var(--primary-green); color: white;">
+        <div class="container text-center py-4">
+            <h2 class="fw-bold mb-4">Ready to Transform Football Networking?</h2>
+            <p class="lead mb-5">Join the platform revolutionizing how football professionals connect worldwide</p>
+            <a href="#" class="btn btn-light btn-lg px-5 me-3">Sign Up Free</a>
+            <a href="#" class="btn btn-outline-light btn-lg px-5">Request Demo</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-futbol me-2"></i>Football Club</h5>
+                    <p>The world's first dedicated professional network for football talent.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Platform</h5>
+                    <div class="footer-links">
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">Mobile App</a>
+                        <a href="#">Partners</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Resources</h5>
+                    <div class="footer-links">
+                        <a href="#">Blog</a>
+                        <a href="#">Help Center</a>
+                        <a href="#">Tutorials</a>
+                        <a href="#">API Docs</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Company</h5>
+                    <div class="footer-links">
+                        <a href="#">About</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h5>Languages</h5>
+                    <div class="footer-links">
+                        <a href="#">English</a>
+                        <a href="#">العربية</a>
+                        <a href="#">Deutsch</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 Footclub. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3">Privacy Policy</a>
+                    <a href="#" class="text-white me-3">Terms of Service</a>
+                    <a href="#" class="text-white">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Enhanced JavaScript for the football platform
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate elements on scroll
+            const animateOnScroll = (elements, className) => {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add(className);
+                        }
+                    });
+                }, { threshold: 0.1 });
+                
+                elements.forEach(el => observer.observe(el));
+            };
+            
+            // Animate feature cards
+            const featureCards = document.querySelectorAll('.feature-card');
+            featureCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+            animateOnScroll(featureCards, 'animate__animated animate__fadeInUp');
+            
+            // Language selector functionality
+            const languageBtn = document.querySelector('.language-btn');
+            if (languageBtn) {
+                languageBtn.addEventListener('click', function() {
+                    // In a real app, this would open a language selector modal
+                    alert('Language selection would appear here. Options: English, العربية, Deutsch');
+                });
+            }
+            
+            // Role-based signup buttons
+            const roleButtons = document.querySelectorAll('.btn-role-signup');
+            roleButtons.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    const role = this.getAttribute('data-role');
+                    // In a real app, this would direct to appropriate signup flow
+                    console.log(`Initiating signup flow for: ${role}`);
+                });
+            });
+            
+            // Simulate loading of user data
+            setTimeout(() => {
+                // This would be replaced with actual API calls
+                console.log('Loading user data...');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

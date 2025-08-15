@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Leave a Review</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            padding: 20px;
+        }
+        .review-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        textarea {
+            resize: vertical;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        /* Star rating styles */
+        .star-rating {
+            direction: rtl;
+            display: inline-flex;
+            font-size: 24px;
+            justify-content: center;
+            gap: 5px;
+        }
+        .star-rating input {
+            display: none;
+        }
+        .star-rating label {
+            color: #ccc;
+            cursor: pointer;
+        }
+        .star-rating input:checked ~ label {
+            color: rgb(255, 183, 0);
+        }
+        .star-rating label:hover,
+        .star-rating label:hover ~ label {
+            color: rgb(255, 183, 0);
+        }
+    </style>
+</head>
+<body>
+
+<div class="review-container">
+    <h2>Review: Awesome Coffee Mug</h2>
+    <form action="save_review.php" method="POST">
+        <input type="hidden" name="product_id" value="1">
+
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label>Rating:</label>
+        <div class="star-rating">
+            <input type="radio" id="star5" name="rating" value="5" required><label for="star5">★</label>
+            <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+            <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+            <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+            <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+        </div>
+
+        <label for="review">Your Review:</label>
+        <textarea id="review" name="review" rows="5" required></textarea>
+
+        <button type="submit" name="submit">Submit Review</button>
+    </form>
+    /<p style="text-align:center; margin-top: 10px;">
+        <a href="view_reviews.php?product_id=1">View Reviews for this Product</a>
+    </p>
+</div>
+
+</body>
+</html>
